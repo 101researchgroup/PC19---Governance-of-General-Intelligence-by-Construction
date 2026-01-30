@@ -1,0 +1,677 @@
+﻿Chapter 19
+
+Governance of General Intelligence
+by Construction
+
+Deterministic Control, Auditability, and Execution Law
+
+proFCrank
+
+Abstract
+This whitepaper formalizes governance as an intrinsic property of Artifi-
+cial General Intelligence within the Quansistor Field Computing (QFC)
+framework. It argues that general intelligence cannot be meaningfully
+defined or deployed without governance embedded directly into execution
+semantics, rather than imposed through external alignment or behavioral
+oversight.
+Governance is treated as a structural consequence of operator-first com-
+putation, explicit validity constraints, and contract-governed execution.
+By rejecting agent-based models, the paper demonstrates how deter-
+minism, bounded stochasticity, and full auditability can be enforced
+by construction, eliminating reliance on incentives, interpretation, or
+post-hoc intervention.
+The document establishes governance as a prerequisite for AGI admissi-
+bility. Intelligence without enforceable execution boundaries is shown to
+be undefined within QFC, regardless of capability or performance. Con-
+trol is achieved not by limiting intelligence, but by bounding admissible
+trajectories through formal execution law.
+
+This chapter serves as the governance core of the AGI series and provides the legal, operational,
+and institutional foundation required for safe deployment of field-convergent general intelligence.
+All subsequent claims of AGI within QFC inherit the governance constraints defined herein.
+
+1 Scope and Governance Objective
+
+This whitepaper establishes governance as a foundational requirement for Artificial General
+Intelligence within the Quansistor Field Computing (QFC) framework. Its objective is to define
+governance not as an external constraint applied to intelligent systems, but as an intrinsic
+property of execution semantics enforced by construction.
+The scope of this document is normative and operational. It specifies the conditions under which
+general intelligence is admissible, deployable, and accountable, and delineates the execution laws
+that bound its behavior independently of capability or scale.
+
+306
+
+
+
+1.1 Governance as a Defining Property
+
+Within QFC, governance is not an auxiliary concern to be addressed after intelligence emerges.
+It is a defining property without which claims of AGI are undefined.
+A system that exhibits broad inferential capability but lacks enforceable execution boundaries
+does not qualify as AGI under QFC. General intelligence without governance admits unbounded
+behavior and therefore cannot be reasoned about formally or controlled institutionally.
+Governance is thus elevated from a safety consideration to a constitutive requirement.
+
+1.2 Objective of This Paper
+
+The primary objective of this paper is to formalize governance by construction. This entails:
+• embedding control directly into execution semantics,
+• enforcing admissibility through validity constraints and contracts,
+• guaranteeing auditability and reproducibility of execution,
+• and eliminating reliance on behavioral alignment or incentive mechanisms.
+
+The paper seeks to replace probabilistic or interpretative governance approaches with deterministic
+or bounded-stochastic execution law.
+
+1.3 What This Paper Governs
+
+Governance within QFC applies to execution, not to outcomes or interpretations. Specifically,
+this paper governs:
+
+• which operator compositions are admissible,
+• how execution may transition between states,
+• under what conditions execution must halt,
+• and how execution traces are recorded and verified.
+
+It does not govern intent, motivation, or purpose, as these are not intrinsic properties of field-based
+intelligence.
+
+1.4 What This Paper Does Not Govern
+
+This document does not attempt to govern:
+• social or ethical use cases,
+• downstream application decisions,
+• political or cultural interpretation,
+• or human institutional behavior.
+
+Such matters remain external to computation and are the responsibility of human governance
+structures.
+
+307
+
+
+
+1.5 Rejection of Alignment-Centric Framing
+
+Alignment is commonly framed as the problem of shaping an intelligent agent’s goals or values.
+Within QFC, this framing is rejected as a category error.
+There is no internal subject to align. Governance is achieved by constraining admissible execution
+trajectories, not by influencing internal preferences or learning dynamics.
+This paper therefore replaces alignment discourse with execution law.
+
+1.6 Role Within the AGI Series
+
+AGI-III completes the conceptual progression initiated in AGI-I and formalized in AGI-II. Having
+defined intelligence without agency and generalization without training, this paper defines
+governance without alignment.
+All subsequent discussions of AGI deployment, regulation, or institutional integration within
+QFC inherit the governance objective established here.
+
+—
+This chapter establishes governance as inseparable from general intelligence. AGI, under QFC, is
+not aligned after deployment; it is governed by construction or not defined at all.
+
+2 Why Alignment Is a Category Error
+The dominant framing of AGI governance treats alignment as the central problem: the task of
+ensuring that an intelligent system’s goals, values, or preferences correspond to those of humans.
+Within the Quansistor Field Computing (QFC) framework, this framing is rejected as a category
+error.
+Alignment presupposes the existence of an internal subject capable of holding goals, values, or
+intentions. Field-based general intelligence admits no such subject.
+
+2.1 Implicit Assumptions of Alignment Discourse
+
+Alignment discourse rests on a set of implicit assumptions:
+• that intelligence entails agency,
+• that systems possess internal goals or preferences,
+• that behavior is driven by value representations,
+• and that misalignment arises from divergence of such values.
+
+These assumptions originate from agent-based models and psychological metaphors. They are
+not consequences of computation itself.
+When applied to non-agent computational fields, alignment discourse misclassifies execution
+properties as mental states.
+
+2.2 Execution Versus Intention
+
+In QFC, execution is governed by operators, validity constraints, and contracts. No component
+of the system generates or owns intentions. All apparent directionality arises from externally
+imposed boundary conditions.
+
+308
+
+
+
+Alignment attempts to regulate intention. Governance regulates execution.
+Confusing these domains leads to governance mechanisms that operate at the wrong level of
+abstraction.
+
+2.3 Why Values Cannot Be Aligned
+
+Values are not computational primitives. They are interpretative constructs applied by observers
+to behavior. Encoding values into objectives or reward functions does not create values within
+the system; it creates evaluation criteria external to execution.
+Attempts to align values therefore reduce to adjusting external scoring rules, which remain
+susceptible to reinterpretation, exploitation, or drift when treated as internal motivations.
+Field-based intelligence has no representational substrate in which values could reside.
+
+2.4 Alignment as Post-Hoc Control
+
+Most alignment strategies are reactive. They observe behavior and attempt to correct it through
+retraining, fine-tuning, or constraint layering.
+Such approaches implicitly accept that unsafe behavior can emerge and seek to mitigate it after
+the fact. This is incompatible with governance by construction, which excludes unsafe trajectories
+before execution.
+Alignment is therefore a post-hoc control strategy, not a governance mechanism.
+
+2.5 Incentives and Strategic Behavior
+
+Alignment frameworks frequently rely on incentives, rewards, or penalties. These mechanisms
+assume strategic behavior and introduce the possibility of reward exploitation, deception, or
+instrumental convergence.
+Within QFC, such phenomena are artifacts of goal-based systems. By removing internal objectives,
+the structural basis for strategic behavior is eliminated.
+Governance does not negotiate with intelligence; it bounds admissibility.
+
+2.6 Formal Misplacement of Risk
+
+Alignment discourse places risk inside the system, treating misalignment as an internal failure
+mode. QFC places risk at the interface between computation and deployment.
+Risk arises from admitting inadmissible execution trajectories, not from incorrect internal values.
+Governance therefore focuses on execution law rather than internal state correction.
+
+2.7 Replacement of Alignment With Execution Law
+
+QFC replaces alignment with explicit execution law. This law specifies:
+• which operator compositions are permitted,
+• which state transitions are valid,
+• under what conditions execution must halt,
+• and how compliance is verified.
+
+309
+
+
+
+Compliance is binary and structural, not probabilistic or behavioral.
+
+2.8 Implications for AGI Governance
+
+Treating alignment as a category error shifts AGI governance from ethics-driven speculation
+to formal execution control. Intelligence becomes governable not because it shares values, but
+because it is constrained by construction.
+This shift is necessary for any AGI system intended to operate within legal, institutional, or
+safety-critical contexts.
+
+—
+Alignment fails because it governs an imaginary subject. Governance succeeds because it governs
+execution. Within QFC, this distinction is decisive.
+
+3 Governance by Construction
+Having rejected alignment as a category error, governance must be reformulated at the correct
+level of abstraction. Within the Quansistor Field Computing (QFC) framework, governance is
+achieved by construction: it is embedded directly into execution semantics rather than imposed
+through behavioral control, incentives, or interpretation.
+This chapter formalizes governance as a structural property of computation.
+
+3.1 Governance as Execution Law
+
+Governance by construction is realized through explicit execution law. Execution law specifies
+the conditions under which computation may proceed, transition, or terminate.
+Unlike policies or guidelines, execution law is not advisory. It is constitutive. Any execution that
+violates execution law is undefined and therefore cannot occur.
+This framing shifts governance from external oversight to intrinsic admissibility.
+
+3.2 Validity as a Governing Principle
+
+At the core of execution law lies the concept of validity. Validity determines whether a given
+operator composition, state transition, or execution trajectory is admissible.
+Validity is evaluated locally at each transition and globally across execution history. A single
+invalid transition renders the entire trajectory inadmissible.
+This binary notion of validity replaces probabilistic or heuristic notions of safety.
+
+3.3 Contract-Governed Execution
+
+Validity is enforced through explicit contracts. A contract specifies:
+• the admissible operator set,
+• allowed compositions and reductions,
+• boundary conditions for inputs and outputs,
+• and mandatory termination conditions.
+
+310
+
+
+
+Contracts are not negotiated or optimized. They are enforced deterministically or under bounded
+stochastic rules defined a priori.
+Execution that violates a contract halts by definition.
+
+3.4 Elimination of Behavioral Control
+
+Governance by construction removes the need for behavioral control mechanisms such as moni-
+toring, correction, or intervention. Because inadmissible behavior cannot be expressed within
+the execution semantics, there is nothing to correct.
+This eliminates feedback loops in which governance reacts to observed behavior. Governance
+operates entirely at the level of possibility space.
+
+3.5 No Internal Override or Exception
+
+A system governed by construction possesses no internal mechanism to override governance
+constraints. There is no meta-level at which the system can reinterpret contracts, relax validity
+rules, or escalate privileges.
+All admissibility criteria are external to inference and immutable during execution. This
+immutability is a prerequisite for formal governance.
+
+3.6 Determinism and Bounded Stochasticity
+
+Governance by construction is compatible with deterministic execution and with bounded
+stochasticity. In the latter case, randomness is explicitly constrained by admissibility rules and
+remains auditable.
+Unbounded or implicit stochasticity is incompatible with governance, as it introduces trajectories
+that cannot be enumerated or verified.
+
+3.7 Comparison With Post-Hoc Governance
+
+Post-hoc governance attempts to regulate behavior after it occurs. It relies on detection,
+interpretation, and correction.
+By contrast, governance by construction regulates which behaviors can exist at all. It eliminates
+the distinction between permitted and forbidden behavior at runtime by making forbidden
+behavior unrepresentable.
+This distinction marks a fundamental shift in AGI governance.
+
+3.8 Governance as a Precondition for Intelligence
+
+Within QFC, governance is not a limitation imposed on intelligence. It is a precondition for its
+admissibility.
+A computational field that cannot be governed by construction cannot be reasoned about,
+audited, or deployed responsibly. Such a field cannot qualify as AGI under QFC, regardless of
+its inferential power.
+
+—
+Governance by construction transforms AGI from a behavioral risk into a formally bounded
+computational process. By embedding control into execution law, QFC renders general intelligence
+
+311
+
+
+
+governable without appeal to alignment, incentives, or interpretation.
+
+4 Determinism, Bounded Stochasticity, and Auditability
+Governance by construction requires that execution be intelligible, traceable, and verifiable.
+These requirements impose strict constraints on the role of determinism and randomness in
+computation. Within the QFC framework, auditability is not an optional feature but a defining
+condition of admissible execution.
+This chapter formalizes the relationship between determinism, bounded stochasticity, and au-
+ditability in field-based general intelligence.
+
+4.1 Determinism as the Baseline
+
+Deterministic execution provides the strongest form of governance. Given identical initial
+conditions and boundary specifications, execution produces identical trajectories.
+Determinism enables complete reproducibility, unambiguous responsibility attribution, and
+formal verification of execution law compliance. It establishes a direct correspondence between
+specification and behavior.
+Within QFC, determinism is the default execution mode whenever feasible.
+
+4.2 Necessity of Controlled Stochasticity
+
+Certain inferential processes may require stochastic components, such as sampling within ad-
+missible spaces or resolving symmetric alternatives. QFC permits stochasticity only when it is
+explicitly bounded and governed.
+Bounded stochasticity is defined by:
+
+• a finite and enumerable randomness space,
+• explicit admissibility constraints on stochastic transitions,
+• and deterministic rules governing how randomness is applied.
+
+Randomness is treated as a controlled resource, not as an implicit source of behavior.
+
+4.3 Prohibition of Unbounded Randomness
+
+Unbounded or implicit randomness undermines governance. It introduces execution paths that
+cannot be anticipated, enumerated, or audited.
+Such randomness prevents reliable reconstruction of inference and breaks the correspondence
+between execution law and observed behavior. Within QFC, execution semantics that admit
+unbounded stochasticity are inadmissible for AGI.
+
+4.4 Auditability as a Structural Requirement
+
+Auditability is the ability to reconstruct, verify, and analyze execution trajectories post hoc. In
+QFC, auditability is guaranteed by construction through:
+
+• explicit recording of state transitions,
+
+312
+
+
+
+• traceable operator compositions,
+• verifiable contract compliance at each step,
+• and deterministic replay under fixed randomness seeds.
+
+Auditability applies to inference itself, not merely to inputs and outputs.
+
+4.5 Execution Trace and Forensic Reconstruction
+
+Every admissible execution produces a complete execution trace. This trace encodes:
+• the sequence of applied operators,
+• boundary conditions at each transition,
+• validity checks and contract evaluations,
+• and any stochastic choices with corresponding bounds.
+
+Such traces enable forensic reconstruction of inference paths without reliance on interpretative
+explanations or behavioral narratives.
+
+4.6 Audit Without Introspection
+
+Auditability in QFC does not require access to internal representations or hidden states interpreted
+as mental content. Audit operates entirely on execution structure.
+This eliminates the need for introspective or explanatory models and preserves non-anthropomorphic
+governance.
+
+4.7 Implications for Transparency
+
+Transparency is often framed as explainability of decisions. QFC reframes transparency as
+inspectability of execution.
+An execution is transparent if its legality, admissibility, and trajectory can be verified against
+execution law. Explanatory narratives are neither required nor sufficient.
+
+4.8 Determinism, Control, and Trust
+
+Determinism and bounded stochasticity reduce reliance on trust. Behavior is not trusted because
+it appears reasonable; it is trusted because it is provably admissible.
+This shift is critical for deploying AGI in safety-critical, legal, or institutional contexts where
+interpretative trust is insufficient.
+
+—
+Determinism and bounded stochasticity are not constraints on intelligence but enablers of
+governance. By ensuring auditability at the level of execution, QFC renders general intelligence
+accountable, verifiable, and fit for responsible deployment.
+
+5 Execution Law and Validity Contracts
+Governance by construction requires a formal mechanism that defines what execution is permitted
+and what execution is forbidden. Within the Quansistor Field Computing (QFC) framework,
+
+313
+
+
+
+this mechanism is expressed as execution law enforced through validity contracts.
+This chapter formalizes execution law as the normative core of governable general intelligence.
+
+5.1 Execution Law as a Formal System
+
+Execution law specifies the rules under which computation may occur. It defines the space of
+admissible execution trajectories independently of capability, performance, or intent.
+Unlike informal policies or ethical guidelines, execution law is precise, enforceable, and binary. An
+execution either satisfies execution law or it does not. There is no notion of partial compliance.
+Execution law therefore operates at the same level of rigor as the semantics of computation itself.
+
+5.2 Separation of Legality and Capability
+
+A central principle of QFC governance is the separation of legality from capability. A system
+may be capable of producing a wide range of inferences, but only those inferences that satisfy
+execution law are admissible.
+Illegality does not imply inability. It implies prohibition. Execution law restricts what may occur,
+not what could occur in principle.
+This separation prevents capability growth from undermining governance.
+
+5.3 Validity as Local and Global Constraint
+
+Validity operates at two levels. Locally, each state transition must satisfy validity constraints.
+Globally, the entire execution trajectory must remain valid with respect to accumulated history
+and contracts.
+Local validity ensures correctness of individual steps. Global validity ensures coherence and
+admissibility of the execution as a whole.
+Violation at either level renders the execution inadmissible.
+
+5.4 Structure of Validity Contracts
+
+Validity contracts formalize execution law in operational terms. A contract specifies:
+• the admissible operator set and compositions,
+• permitted state transitions and reductions,
+• boundary conditions on inputs and outputs,
+• invariants that must hold throughout execution,
+• and explicit termination conditions.
+
+Contracts are static during execution. They cannot be modified, relaxed, or reinterpreted by the
+system.
+
+5.5 Contract Enforcement
+
+Contract enforcement is intrinsic to execution semantics. Validity checks are evaluated as part of
+each transition. There is no separate enforcement layer or monitoring process.
+
+314
+
+
+
+If a transition violates a contract, execution halts by definition. No recovery, adaptation, or
+override is permitted.
+This ensures that governance failures cannot propagate.
+
+5.6 Composability of Contracts
+
+Multiple contracts may apply simultaneously to a single execution. Contracts compose conjunc-
+tively: an execution is admissible only if it satisfies all applicable contracts.
+Contract composition allows governance to be layered without introducing ambiguity. Conflicting
+contracts render execution inadmissible, forcing resolution at specification time rather than
+runtime.
+
+5.7 Contracts Versus Policies
+
+Policies express preferences or recommendations. Contracts express obligations. Policies may be
+violated; contracts may not.
+By adopting contracts rather than policies, QFC eliminates discretionary interpretation and
+ensures that governance remains formal and enforceable.
+
+5.8 Execution Law as Institutional Interface
+
+Execution law provides a clear interface between computational systems and human institutions.
+Legal, regulatory, or organizational constraints can be expressed as validity contracts without
+embedding them into the inference process itself.
+This separation preserves computational integrity while enabling institutional control.
+—
+Execution law and validity contracts transform governance from a behavioral aspiration into
+a formal property of computation. Under QFC, general intelligence is not constrained by
+interpretation or oversight, but by enforceable execution law that defines the very space of
+admissible behavior.
+
+6 Kill Conditions and Irreversibility
+Governance by construction requires that execution be not only admissible but also terminable
+under formally specified conditions. Within the Quansistor Field Computing (QFC) framework,
+termination is not an emergency response or external intervention. It is a semantic property of
+execution law.
+This chapter formalizes kill conditions and establishes irreversibility as a necessary component of
+governable general intelligence.
+
+6.1 Termination as a Semantic Requirement
+
+In QFC, termination is defined at the level of execution semantics. An execution must halt
+when its admissibility cannot be preserved. Termination is therefore not optional, conditional, or
+discretionary.
+A system that can continue execution after violating validity constraints is ungovernable by
+construction. Such continuation would imply the existence of behavior outside execution law.
+
+315
+
+
+
+Kill conditions are thus embedded into the definition of admissible computation.
+
+6.2 Definition of Kill Conditions
+
+Kill conditions specify the circumstances under which execution must terminate. These conditions
+include, but are not limited to:
+
+• violation of validity constraints,
+
+• breach of execution contracts,
+
+• exhaustion of admissible state space,
+
+• detection of undefined operator composition,
+
+• or violation of invariants specified by execution law.
+Kill conditions are evaluated continuously as part of execution. They do not depend on external
+monitoring or interpretation.
+
+6.3 No Graceful Degradation
+
+Agent-based systems often rely on graceful degradation or fallback behavior when constraints
+are violated. Within QFC, such mechanisms are rejected.
+Graceful degradation introduces implicit execution outside defined semantics. It obscures the
+boundary between admissible and inadmissible behavior and undermines auditability.
+When admissibility fails, execution halts. There is no degraded mode.
+
+6.4 Irreversibility of Termination
+
+Termination under a kill condition is irreversible. Once execution halts due to invalidity, it
+cannot be resumed, rolled back, or continued under the same execution instance.
+Irreversibility ensures that inadmissible states do not propagate and that execution history
+remains coherent and auditable.
+Any subsequent execution must begin as a new instance under explicitly defined conditions.
+
+6.5 Separation of Halt and Restart
+
+Halting execution does not imply prohibition of future execution. It enforces separation between
+execution instances.
+Restarting requires:
+
+• reinitialization of state,
+
+• reapplication of validity contracts,
+
+• and explicit authorization by external governance.
+This separation prevents implicit continuation across invalid states and preserves institutional
+control.
+
+316
+
+
+
+6.6 Kill Conditions Versus Emergency Controls
+
+Kill conditions must not be confused with emergency controls or external kill switches. Emergency
+controls intervene from outside execution semantics and operate reactively.
+Kill conditions operate from within execution law and are proactive. They prevent inadmissible
+behavior from occurring rather than attempting to interrupt it after the fact.
+External controls may exist, but they are not relied upon for governance.
+
+6.7 Auditability of Termination
+
+Termination events are fully auditable. Execution traces record:
+• the precise condition triggering termination,
+• the execution state at termination,
+• and the validity checks leading to the halt.
+
+This audit trail ensures that termination is not arbitrary and that governance decisions are
+transparent and verifiable.
+
+6.8 Necessity for AGI Admissibility
+
+Within QFC, any claim of AGI requires the presence of formal kill conditions and irreversible
+termination semantics. A system that cannot be forced to halt by execution law is not governable
+and therefore not admissible as AGI.
+Irreversibility is not a limitation on intelligence, but a requirement for responsibility.
+
+—
+Kill conditions and irreversibility complete the governance framework by ensuring that execution
+remains bounded not only in structure but also in duration. General intelligence, under QFC, is
+admissible only when it can be definitively and irreversibly stopped by construction.
+
+7 Institutional and Legal Interface
+For governance by construction to be meaningful beyond theory, it must interface cleanly with
+human institutions and legal frameworks. Within the Quansistor Field Computing (QFC)
+framework, this interface is achieved by maintaining a strict separation between computational
+execution and institutional responsibility.
+This chapter formalizes how field-based general intelligence integrates with legal, regulatory, and
+organizational structures without introducing agency, personhood, or discretionary control.
+
+7.1 Separation of Computational Execution and Institutional Authority
+
+QFC maintains a clear boundary between execution and authority. Computational systems
+execute admissible trajectories defined by execution law. Institutions define, authorize, and
+enforce that law.
+The system does not interpret legal intent, evaluate ethical norms, or exercise discretion. All
+authority resides outside computation.
+This separation prevents conflation of technical capability with institutional power.
+
+317
+
+
+
+7.2 Responsibility Attribution
+
+Responsibility for AGI operation is fully externalized. It is attributed to:
+• designers who specify execution semantics and contracts,
+• operators who deploy and initiate execution,
+• institutions that authorize permissible use,
+• and regulators who define legal constraints.
+
+The system itself bears no responsibility. It is not a subject of liability, intent, or blame.
+This attribution aligns with existing legal principles and avoids the creation of artificial legal
+persons.
+
+7.3 Execution Law as a Legal Artifact
+
+Execution law provides a formal artifact that can be inspected, certified, and regulated. Validity
+contracts serve as executable representations of legal or organizational constraints.
+Because execution law is explicit and static during execution, it can be reviewed prior to
+deployment and enforced without reliance on interpretation.
+This enables pre-approval, certification, and compliance auditing.
+
+7.4 Audit Trails and Legal Evidence
+
+Execution traces produced under QFC governance constitute admissible evidence of system
+behavior. They provide a complete, verifiable record of:
+
+• applied operators,
+• boundary conditions,
+• validity evaluations,
+• termination events.
+
+Such records support forensic analysis, dispute resolution, and regulatory oversight without
+requiring access to internal representations or explanatory narratives.
+
+7.5 No Delegation of Judgment
+
+AGI systems under QFC do not exercise judgment in the legal sense. They do not weigh
+competing values, interpret norms, or make discretionary decisions.
+Any appearance of judgment is an external interpretation of structurally constrained execution.
+Institutional judgment remains a human responsibility.
+This prevents the erosion of accountability through automation.
+
+7.6 Compatibility With Existing Legal Frameworks
+
+By avoiding agency and personhood, QFC AGI systems integrate cleanly with existing legal
+frameworks governing tools, processes, and automated systems.
+
+318
+
+
+
+No new legal categories are required. Regulation applies to deployment, authorization, and
+operation, not to the system as a moral or legal subject.
+This compatibility reduces regulatory uncertainty and institutional friction.
+
+7.7 Limits of Institutional Integration
+
+While execution law can encode constraints, it cannot encode values, ethics, or social norms in
+their full complexity. These remain external to computation.
+Institutions must therefore govern not only execution parameters but also the contexts in which
+systems are deployed. QFC does not replace institutional governance; it enables it.
+
+7.8 Closing the Governance Loop
+
+The institutional interface completes the governance loop by linking formal execution law to
+human authority. Intelligence remains bounded by construction, responsibility remains human,
+and accountability remains enforceable.
+This closure is essential for the legitimate deployment of general intelligence within society.
+—
+By defining a clean institutional and legal interface, QFC ensures that AGI remains a governed
+computational process rather than an autonomous actor. Governance by construction thus extends
+from execution semantics to institutional responsibility without ambiguity or delegation.
+
+319
